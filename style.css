@@ -1,0 +1,175 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f4f8;
+}
+
+/* ===== NAVBAR ===== */
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1a1a2e;
+    padding: 16px 32px;
+}
+
+.logo a{
+    color: #ffffff;
+    font-size: 22px;
+    text-decoration: none;
+}
+
+.nav-links{
+    display: flex;
+    gap: 24px;
+    list-style: none;
+}
+
+.nav-links a{
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.nav-links a:hover{
+    color: #90caf9;
+}
+
+/* ===== SERVICES SECTION ===== */
+.services-section{
+    padding: 60px 32px;
+}
+
+.services-section h2{
+    text-align: center;
+    color: #1a1a2e;
+    font-size: 32px;
+    margin-bottom: 36px;
+}
+
+/* Cards Container - flex-wrap */
+
+.cards{
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Each Card - flex-basis here */
+
+.card{
+    flex-basis: 280px;
+    flex-grow: 1;
+    flex-shrink: 1;
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 28px 24px;
+    border: 1px solid  #e0e0e0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    /* max-width: 320px; */
+}
+
+.card h3{
+    font-size: 20px;
+    color:  #1a1a2e;
+}
+
+.card p{
+    font-size: 14px;
+    color: #666666;
+    line-height: 1.6;
+    flex-grow: 1;
+}
+
+.card{
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-6px);
+}
+
+/* Featured card - align-self + order */
+.featured{
+    background-color: #1565c0;
+    align-self: flex-start;
+    order: -1;
+}
+
+.badge {
+    background-color: #ffffff;
+    color: #1565c0;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 4px 12px;
+    border-radius: 20px;
+    /* display: inline-block; */
+    margin-bottom: 12px;
+    align-self: flex-start;
+}
+.featured h3{
+    color: #ffffff;
+}
+
+.featured p{
+    color: #bbdefb;
+}
+
+/* Last card order change */
+.last-card{
+    order: 2;
+}
+
+/* Button inside card */
+.btn{
+    display: inline-block;
+    background-color:  #1565c0;
+    color: #ffffff;
+    padding: 8px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 13px;
+    text-align: center;
+}
+
+.featured .btn{
+    background-color: #ffffff;
+    color: #1565c0;
+}
+
+.btn:hover{
+    opacity: 0.85;
+}
+
+/* ===== CONTACT SECTION ===== */
+.contact-section{
+    display: flex;
+    justify-content: center;
+    padding: 20px 32px 60px;
+}
+
+.btn-contact{
+    background-color: #1a1a2e;
+    color: #ffffff;
+    padding: 14px 40px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.btn-contact:hover{
+    background-color: #1565c0;
+}
+
+.btn, .btn-contact{
+    transition: 0.3s;
+}
